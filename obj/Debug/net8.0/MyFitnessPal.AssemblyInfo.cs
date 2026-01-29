@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyFitnessPal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c4c7017eaa3cf2fcce9a77a2f33689e70d26ae1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3aa9bdff03ee02b52ff47b06cb956e256b0374f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyFitnessPal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyFitnessPal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
